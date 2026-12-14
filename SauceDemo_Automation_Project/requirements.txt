@@ -1,0 +1,5 @@
+selenium>=4.15
+pytest>=7.4
+pytest-html>=4.0
+pytest-xdist>=3.5
+pytest-rerunfailures>=13.0
